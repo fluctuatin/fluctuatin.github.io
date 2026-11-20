@@ -7,47 +7,39 @@
         <link rel="stylesheet" href="styles.css" />
         <script src="script.js"></script>
         <style>
-            #heroDiv {
+            #title{
                 display: flex;
+                justify-content: center;
+                align-items: center;
             }
         </style>
     </head>
-<!-- Commentary 
-    Work in progress k?
--->
+<!-- -->
     <body>
-        <header>
-            <div class="navbar">
-                <h1 class="logotype">fluctuating<span style="font-weight: normal">.art</span></h1>
-                <div class="subbar">
-                    <!-- Hidden Burger -->
-                    <button class="burger" id="burger" onclick="console.log('Noted')">&#9776;</button>
-                    <!-- Usually visible subbar -->
-                    <ul class="list" id="list">
-                        <li><a id="About" href="about.html">About</a></li>
-                        <li><a id="Resume" href="resume.html">Résumé</a></li>
-                        <li><a id="Portfolio" href="https://www.artstation.com/fluctuating" target="_blank">Portfolio<img class="external" src="images/extern.svg"/></a></li>
-                    </ul>
-                </div>
-            </div>
-        </header>
-        <div id="heroDiv">
+        <!--Central text block-->
+        <div id="title">
             <div id="meInfo">
-                <div id="background"></div>
-                <h1 id="myName" class="infoBlock">John Tan E.Y.</h1>
-                <h2 class="infoBlock">Website under construction</h2>  
+                <h1 id="myUsername">Fluctuating</h1>
+                <h2 id="myName">John Tan E.Y.</h2>
+                <h3 class="infoBlock">Website under construction</h3>  
             </div>
         </div>
-        <footer>
-            <div class="foot">
-                <a href="mailto:johnt@fluctuating.art">johnt@fluctuating.art</a>
-                <p>2026 | Website by John Tan Using Github Pages</p>
-                <ul class="footie">
-                    <li><a href=#><img src="images/Circle.svg"/></a></li>
-                    <li><a href=#><img src="images/Circle.svg"/></a></li>
-                    <li><a href=#><img src="images/Circle.svg"/></a></li>
-                    <li><a href=#><img src="images/Circle.svg"/></a></li>
+        <header>
+            <div class="navbar">
+                <ul>
+                    <li>about me</li>
+                    <li>résumé</li>
+                    <li>contact</li>
+                    <li>portfolio</li>
                 </ul>
+            </div>
+        </header>
+        <footer>
+            <div class="footContentLeft">
+                <p>website designed and written by me in plain HTML &amp; CSS in Phoenix Code | Doner font by Rajesh Rajput | Atkinson Hyperlegible by Linus Boman and others</p>
+            </div>
+            <div class="footContentRight"> 
+                <p>John Tan Ern Yong | <a href="mailto:johnt@fluctuating.art">johnt@fluctuating.art</a></p>
             </div>
         </footer>
     </body>
