@@ -18,22 +18,34 @@
                 font-family: 'Doner';
                 font-size: 100px;
                 margin: 10px;
+                color: #092080;
             }
             #myName{
                 font-family: 'Doner';
                 font-weight: 100;
                 font-size: 50px;
                 margin-top: -50px;
+                color: #315FC9;
             }
             .infoBlock{
                 font-family: 'Doner';
                 font-weight: 100;
-                font-size: 20px;
+                font-size: 30px;
+                color: #315FC9;
+            }
+
+            /*temp website notice*/
+            #temp {
+                position: absolute;
+                width: 100px;
+                top: 60vh;
+                right: 20vw;
             }
         </style>
     </head>
 <!-- -->
     <body>
+        <img id="temp" src="images/Temp notice.png"/>
         <!--Central text block-->
         <div id="title">
             <div id="meInfo">
@@ -51,13 +63,13 @@
                     <li>about me</li>
                     <li>résumé</li>
                     <li>contact</li>
-                    <li>portfolio</li>
+                    <li id="portfolio"><a href="https://www.artstation.com/fluctuating">portfolio<img class="external" src="images/extern.svg"/></a></li>
                 </ul>
             </div>
         </header>
         <footer>
             <div class="footContentLeft">
-                <p>website designed and written by me in plain HTML &amp; CSS in Phoenix Code | Doner font by Rajesh Rajput | Atkinson Hyperlegible by Linus Boman and others</p>
+                <p>website designed and written by me in plain HTML &amp; CSS | Doner font by Rajesh Rajput | Atkinson Hyperlegible by Linus Boman and others</p>
             </div>
             <div class="footContentRight"> 
                 <p>John Tan Ern Yong | <a href="mailto:johnt@fluctuating.art">johnt@fluctuating.art</a></p>

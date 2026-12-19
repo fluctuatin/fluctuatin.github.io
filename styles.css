@@ -62,6 +62,7 @@ footer {
     /*Align text to bottom*/
     display: flex;
     align-self: flex-end;
+    text-align: right;
 }
 
 /*Navbar all pages*/
@@ -84,9 +85,25 @@ header {
     margin: 5px;
     /*just to hide the overflow for now*/
     margin-bottom: 20px;
-    background-color: #092080;
+    background-color: #315FC9;
     width: 161px;
     text-align: left;
+}
+
+/*portfolio button all pages*/
+
+#portfolio {
+    background-color: #67AFE8;
+}
+
+#portfolio a {
+    color: white;
+    text-decoration: none;
+}
+
+.external {
+    margin-left: 37px;
+    width: 16px;
 }
 
 /*Media Query for smaller window sizes*/
