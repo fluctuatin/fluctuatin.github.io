@@ -34,15 +34,15 @@ footer {
     bottom: 0;
     /*Set footer width to window width*/
     width: 100vw;
-    height: 90px;
+    height: 65px;
     /*Have footer rest against side*/
     margin: 0;
     /*Font properties*/
     font-family: 'Doner';
-    font-size: small;
+    font-size: 10px;
     color: #67AFE8;
     /*Buffer content*/
-    padding:10px;
+    padding: 10px;
     /*Put content on each side*/
     display: flex;
     justify-content: space-between;
@@ -51,15 +51,45 @@ footer {
     position: relative;
     left: 0;
     bottom: 0;
+    /*Align text to bottom*/
+    display: flex;
+    align-self: flex-end;
 }
 .footContentRight {
     position: relative;
     right: 0;
     bottom: 0;
+    /*Align text to bottom*/
+    display: flex;
+    align-self: flex-end;
 }
 
 /*Navbar all pages*/
 
 header {
-    height: 10px;
+    height: 69px;
+    width: 100vw;
+    position: relative;
+    text-align: center;
+    /*just to hide the overflow for now*/
+    overflow: hidden;
+}
+
+.navbar ul li {
+    font-family: doner;
+    font-size: 17pt;
+    color: #FFFFFF;
+    display: inline-block;
+    padding-left: 10px;
+    margin: 5px;
+    /*just to hide the overflow for now*/
+    margin-bottom: 20px;
+    background-color: #092080;
+    width: 161px;
+    text-align: left;
+}
+
+/*Media Query for smaller window sizes*/
+@media (max-width: 1000px){
+    
 }
