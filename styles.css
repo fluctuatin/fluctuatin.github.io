@@ -14,9 +14,13 @@
 }
 
 @font-face {
-    font-family: 'Doner';
+    font-family: 'Doner bold';
+    src: url(fonts/Doner-BoldDisplay.woff2);
+}
+
+@font-face {
+    font-family: 'Doner black';
     src: url(fonts/Doner-BlackDisplay.woff2);
-    font-weight: bold;
 }
 
 body{
@@ -57,7 +61,7 @@ footer {
 }
 .footContentRight {
     position: relative;
-    right: 0;
+    right: 25px;
     bottom: 0;
     /*Align text to bottom*/
     display: flex;
@@ -65,8 +69,13 @@ footer {
     text-align: right;
 }
 
-/*Navbar all pages*/
+/*removing the hyperlink effects*/
+.footContentRight a {
+    color: #67AFE8;
+    text-decoration: none;
+}
 
+/*Navbar all pages*/
 header {
     height: 69px;
     width: 100vw;
