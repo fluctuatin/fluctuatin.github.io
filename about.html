@@ -3,45 +3,35 @@
     <head>
         <meta charset="UTF-8" />
         <link rel="icon" type="image/x-icon" href="images/favicon.svg">
-        <title>About | Fluctuating</title>
+        <title>Résumé | Fluctuating</title>
         <link rel="stylesheet" href="styles.css" />
         <script src="script.js"></script>
         <style>
-            #heroDiv {
-                display: flexbox !important;
-                overflow: scroll;
-            }
-            #About {
-                filter: brightness(0);
-                cursor: default;
+            /*defining variables*/
+            :root{
+                /*the height of the area above the wrapper*/
+                --topHeight: 65vh;
             }
         </style>
     </head>
-    <!-- Commentary -->
+<!-- -->
     <body>
         <header>
             <div class="navbar">
-                <h1 class="logotype"><a href="index.html" style="color: white">fluctuating<span style="font-weight: normal">.art</span></a></h1>
-                <div class="subbar">
-                    <!-- Hidden Burger -->
-                    <button class="burger" id="burger" onclick="console.log('Noted')">&#9776;</button>
-                    <!-- Usually visible subbar -->
-                    <ul class="list" id="list">
-                        <li><a id="About">About</a></li>
-                        <li><a id="Resume" href=resume.html>Résumé</a></li>
-                        <li><a id="Portfolio" href="https://www.artstation.com/fluctuating" target="_blank">Portfolio<img class="external" src="images/extern.svg"/></a></li>
-                    </ul>
-                </div>
+                <ul>
+                    <a href="about.html"><li>about me</li></a>
+                    <a><li>back</li></a>
+                    <a><li>contact</li></a>
+                    <a href="https://www.artstation.com/fluctuating"><li id="portfolio">portfolio<img class="external" src="images/extern.svg"/></li></a>
+                </ul>
             </div>
         </header>
-        <div id="heroDiv">
-            <img src=#/>
-            <p id="Describe"></p>
-        </div>
         <footer>
-            <div class="foot">
-                <a href="mailto:johnt@fluctuating.art">johnt@fluctuating.art</a>
-                <p>2026 | Website by John Tan Using Github Pages</p>
+            <div class="footContentLeft">
+                <p>website designed and written by me in plain HTML &amp; CSS | Doner font by Rajesh Rajput | Atkinson Hyperlegible by Linus Boman and others</p>
+            </div>
+            <div class="footContentRight"> 
+                <p>John Tan Ern Yong | <a href="mailto:johnt@fluctuating.art">johnt@fluctuating.art</a></p>
             </div>
         </footer>
     </body>

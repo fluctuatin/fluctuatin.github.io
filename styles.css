@@ -30,7 +30,6 @@ body{
 }
 
 /*Footer all pages*/
-
 footer {
     background-color: #092080;
     /*Stick footer to the bottom*/
@@ -38,7 +37,7 @@ footer {
     bottom: 0;
     /*Set footer width to window width*/
     width: 100vw;
-    height: 65px;
+    height: 8vh;
     /*Have footer rest against side*/
     margin: 0;
     /*Font properties*/
@@ -46,14 +45,16 @@ footer {
     font-size: 10px;
     color: #67AFE8;
     /*Buffer content*/
-    padding: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
     /*Put content on each side*/
     display: flex;
     justify-content: space-between;
+    z-index: -300;
 }
 .footContentLeft {
     position: relative;
-    left: 0;
+    left: 15px;
     bottom: 0;
     /*Align text to bottom*/
     display: flex;
@@ -61,7 +62,7 @@ footer {
 }
 .footContentRight {
     position: relative;
-    right: 25px;
+    right: 15px;
     bottom: 0;
     /*Align text to bottom*/
     display: flex;
@@ -77,12 +78,16 @@ footer {
 
 /*Navbar all pages*/
 header {
-    height: 69px;
+    height: 10vh;
     width: 100vw;
     position: relative;
     text-align: center;
     /*just to hide the overflow for now*/
     overflow: hidden;
+}
+
+.navbar {
+    background-color: white;
 }
 
 .navbar ul li {
@@ -99,15 +104,21 @@ header {
     text-align: left;
 }
 
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/*button animations*/
+.navbar ul li:hover {
+    background-color: #092080;
+    transition-duration: 250ms;
+}
+
 /*portfolio button all pages*/
 
 #portfolio {
     background-color: #67AFE8;
-}
-
-#portfolio a {
-    color: white;
-    text-decoration: none;
 }
 
 .external {
@@ -117,5 +128,7 @@ header {
 
 /*Media Query for smaller window sizes*/
 @media (max-width: 1000px){
-    
+    footer {
+        background-color: #415dcc;
+    }
 }
