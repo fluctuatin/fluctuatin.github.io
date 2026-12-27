@@ -110,14 +110,61 @@
                 animation-iteration-count: infinite;
             }
 
+            /*for shrinking*/
+            @media (max-aspect-ratio: 94/80) {
+                
+                :root{
+                /*changing the height of the area above the wrapper*/
+                --topHeight: 45vh;
+                }
+                
+                /*shrinking the font*/
+                #myUsername {
+                    padding-top: 17vh;
+                    font-size: 10vh;
+                    margin: 0;
+                }
+
+                #myName {
+                    font-size: 6vh;
+                    margin-top: -4.5vh;
+                }
+
+                .infoBlock {
+                    font-size: 2.5vh;
+                }
+
+                /*wrapper height*/
+                #wrapper {
+                    height: 19vh;
+                }
+
+                #scroller {
+                    height: 19vh;
+                }
+
+                /*shifting the pics*/
+                #leftOne {
+                    display: none;
+                }
+
+                #rightOne {
+                    transform-origin: center;
+                    left: calc(50% - 28vh);
+                    top: -40vh;
+                    transform: scale(2);
+                }
+
+            }
+
         </style>
     </head>
 <!-- -->
     <body>
         <div class="overlayOverlap-absolute">
             <div class="imageHolder-relative">
-                <img id="leftOne" src="images/Landing bottom.png"/>
-                <img id="rightOne" src="images/Landing top.png"/>
+                <img id="leftOne" src="images/Landing bottom.webp"/>
+                <img id="rightOne" src="images/Landing top.webp"/>
             </div>
         </div>
         <!--Central text block-->

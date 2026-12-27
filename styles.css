@@ -27,6 +27,8 @@ body{
     /*Remove margin*/
     width:100vw;
     margin: 0;
+    /*begone annoying bottom scrollbar when shrinking*/
+    overflow: hidden;
 }
 
 /*Footer all pages*/
@@ -45,15 +47,16 @@ footer {
     font-size: 10px;
     color: #67AFE8;
     /*Buffer content*/
-    padding-bottom: 10px;
-    padding-top: 10px;
+    padding-bottom: 2vh;
+    padding-top: 2vh;
     /*Put content on each side*/
     display: flex;
     justify-content: space-between;
+    overflow: hidden;
     z-index: -300;
 }
 .footContentLeft {
-    position: relative;
+    position: absolute;
     left: 15px;
     bottom: 0;
     /*Align text to bottom*/
@@ -61,7 +64,7 @@ footer {
     align-self: flex-end;
 }
 .footContentRight {
-    position: relative;
+    position: absolute;
     right: 15px;
     bottom: 0;
     /*Align text to bottom*/
@@ -78,7 +81,7 @@ footer {
 
 /*Navbar all pages*/
 header {
-    height: 10vh;
+    height: 8.5vh;
     width: 100vw;
     position: relative;
     text-align: center;
@@ -88,19 +91,22 @@ header {
 
 .navbar {
     background-color: white;
+    height: 100%;
+}
+
+.navbar ul {
+    padding: 0;
 }
 
 .navbar ul li {
     font-family: doner;
-    font-size: 17pt;
+    font-size: 2.5vh;
     color: #FFFFFF;
     display: inline-block;
-    padding-left: 10px;
-    margin: 5px;
-    /*just to hide the overflow for now*/
-    margin-bottom: 20px;
+    padding-left: 1vh;
+    margin: 0.5vh;
     background-color: #315FC9;
-    width: 161px;
+    width: 20vh;
     text-align: left;
 }
 
@@ -122,13 +128,46 @@ header {
 }
 
 .external {
-    margin-left: 37px;
+    margin-left: 6px;
     width: 16px;
 }
 
-/*Media Query for smaller window sizes*/
-@media (max-width: 1000px){
-    footer {
-        background-color: #415dcc;
+/*Shrinking the footer at a certain point since the text scale is fixed*/
+@media (max-width: 950px) {
+
+    .footContentLeft {
+        text-wrap: wrap;
+        max-width: 50vw;
     }
+    
+}
+
+/*Media Query for smaller window sizes*/
+@media (max-aspect-ratio: 94/80){
+
+    /*navbar scaling*/
+    header {
+        height: 24.5vh;
+    }
+
+    .navbar {
+        margin-top: 3vh;
+    }
+
+    .navbar ul li {
+        width: 80%;
+        margin-bottom: 5px;
+    }    
+
+}
+
+/*Media Query for even smaller window sizes*/
+@media (max-aspect-ratio: 5/9) {
+
+    /*colour change for marque*/
+    footer {
+        background-color: black;
+        font-size: 9px;
+    }
+
 }
