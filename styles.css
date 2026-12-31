@@ -162,7 +162,7 @@ header {
 }
 
 /*Media Query for even smaller window sizes*/
-@media (max-aspect-ratio: 5/9) {
+@media (max-aspect-ratio: 85/110) {
 
     /*colour change for marque*/
     footer {
